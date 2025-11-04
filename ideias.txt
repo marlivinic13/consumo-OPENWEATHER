@@ -1,0 +1,4 @@
+1 - apis 
+    unsplash - imagem 
+    weather Map - dados climáticos
+    countryFlags Api - bandeira dos países / https://flagsapi.com/:country_code/:style/:size.png

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clima</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="container">
+      <p>Confira o clima de uma cidade:</p>
+
+      <div id="inputArea">
+        <input type="text" id="inputCidade" placeholder="Digite o nome da cidade">
+        <button type="submit" onclick="pegarDados(event)">
+          <img src="assets/lupa.png" alt="Pesquisar Cidade">
+        </button>
+        <hr>
+      </div>
+
+      <div id="outputArea">
+        <div id="boxPais">
+          <img src="assets/localizacao.png" alt="Ícone de localização">
+          <p id="nomePais"></p>
+          <span id="outFlag"></span>
+        </div>
+
+        <div id="boxClima">
+          <h2 id="temperatura"></h2>
+          <p id="tempo"></p>
+          <span id="iconTempo"></span>
+
+          <div class="climaExtra">
+            <div>
+              <img src="assets/umidade.png" alt="Ícone de umidade">
+              <p id="umidade"></p>
+            </div>
+
+            <div>
+              <img src="assets/vento.png" alt="Ícone de vento">
+              <p id="velVento"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
